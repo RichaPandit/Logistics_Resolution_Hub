@@ -1,0 +1,1 @@
+{"ModelId":"bd7fa1bb-5354-4c5a-b59c-21c1c426ebe5","FetchXML":"<fetch version=\"1.0\" mapping=\"logical\" distinct=\"true\"><entity name=\"log_dispute\"><filter type=\"and\"><condition attribute=\"log_disputetitle\" operator=\"not-null\"/></filter></entity></fetch>","State":"Active","IsBackfill":false}

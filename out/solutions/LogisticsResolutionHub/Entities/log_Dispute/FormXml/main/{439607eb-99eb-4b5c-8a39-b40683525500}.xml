@@ -1,0 +1,260 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{439607eb-99eb-4b5c-8a39-b40683525500}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls">
+      <tabs>
+        <tab verticallayout="true" id="{14a954e8-615d-43ad-af54-3c548ee12016}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{318d53c0-20f8-4c19-b588-6b8054ee54a3}" name="Dispute Details">
+                  <labels>
+                    <label description="Dispute Details" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{53ad7011-73d9-4733-8ff2-c2921a7b3c6c}">
+                        <labels>
+                          <label description="Dispute Title" languagecode="1033" />
+                        </labels>
+                        <control id="log_disputetitle" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="log_disputetitle" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3b19880a-3b00-4640-a783-5ffc21be787c}">
+                        <labels>
+                          <label description="Owner" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e811f480-4eea-4b7c-aad0-9fcdd2c35633}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Customer Name" languagecode="1033" />
+                        </labels>
+                        <control id="log_customername" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="log_customername" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{967c01cc-f85d-4341-a278-1bdeda6c31cf}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Dispute Reference" languagecode="1033" />
+                        </labels>
+                        <control id="log_disputereference" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="log_disputereference" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a559e5d5-ec1c-4df2-beea-f5f5c0f47afb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Customer Email" languagecode="1033" />
+                        </labels>
+                        <control id="log_customeremail" classid="{ADA2203E-B4CD-49BE-9DDF-234642B43B52}" datafieldname="log_customeremail" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7710a2eb-88f6-4969-b314-56e206bd3d6a}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Received Date" languagecode="1033" />
+                        </labels>
+                        <control id="log_receiveddate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="log_receiveddate" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1f09e7c3-aff0-487d-a9dd-faeb0ae02033}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Source Channel" languagecode="1033" />
+                        </labels>
+                        <control id="log_sourcechannel" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="log_sourcechannel" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="Customer Complaint" id="09d22e26-2871-4af7-ae24-069685b7d445" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Customer Complaint" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{c1eaa37d-872e-4ed0-9484-be3ae35084da}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Subject" languagecode="1033" />
+                        </labels>
+                        <control id="log_subject" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="log_subject" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{f15dca3d-8b53-4ef3-97b8-d08de2532fb8}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Dispute Amount" languagecode="1033" />
+                        </labels>
+                        <control id="log_disputeamount" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="log_disputeamount" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{fbadf76f-1d49-43a3-9713-88c1da78ded0}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Dispute Category" languagecode="1033" />
+                        </labels>
+                        <control id="log_disputecategory" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="log_disputecategory" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="AI Assessment" id="a2766d29-a007-4386-bef7-b9b39eff8740" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="AI Assessment" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{b52436d5-9c95-40ef-a92c-a1e72e4f75aa}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="AI Classification" languagecode="1033" />
+                        </labels>
+                        <control id="log_aiclassification" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="log_aiclassification" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3a239699-0ac7-4334-8221-584770f34d93}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="AI Summary" languagecode="1033" />
+                        </labels>
+                        <control id="log_aisummary" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="log_aisummary" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{7b498087-60c1-4995-b511-e54c8813c6bd}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="AI Recommendation" languagecode="1033" />
+                        </labels>
+                        <control id="log_airecommendation" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="log_airecommendation" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a2cc56b8-c099-47b0-9397-64b4c8181c83}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="AI Extracted Amount" languagecode="1033" />
+                        </labels>
+                        <control id="log_aiextractedamount" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="log_aiextractedamount" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{229f75ac-8950-43c9-9806-2f5b721f98b2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Priority" languagecode="1033" />
+                        </labels>
+                        <control id="log_priority" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="log_priority" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="Human Review" id="77532af8-dfa6-4c2c-9c35-ad2ad75d6d55" IsUserDefined="0" locklevel="0" showlabel="true" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="Human Review" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell id="{0e32c9b3-3bbe-4f9e-a3fd-20be8a8ae9a9}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Processing Stage" languagecode="1033" />
+                        </labels>
+                        <control id="log_processingstage" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="log_processingstage" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5fda6a7e-08cd-42db-8e33-43a91f5fb5b2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Email body" languagecode="1033" />
+                        </labels>
+                        <control id="log_emailbody" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="log_emailbody" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2b79a427-0592-4c27-9c60-23cd5b111931}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Handlers Notes" languagecode="1033" />
+                        </labels>
+                        <control id="log_handlersnotes" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="log_handlersnotes" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3121fa21-ea79-402e-b63f-0aaaeff9bad4}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="Resolution Date" languagecode="1033" />
+                        </labels>
+                        <control id="log_resolutiondate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="log_resolutiondate" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{eb95434b-f905-441a-b41e-dafbee9047d8}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{b8b5478b-ee47-458f-876a-50495d5ecd67}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{99e0c84f-def3-46aa-94a3-e560b1b96100}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{6e1ab9e5-a60d-4ffa-b860-76fc7bc7ed58}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{02c9f8dc-bc30-43a0-9ab2-f427c9fb1fb7}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{08e21a54-a2e4-41e4-9f34-4e0f70d59787}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{ed8663c5-f0cd-4b4b-a2a6-0691f1d5251d}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{4afd4188-a431-4383-8a41-f244396d78ec}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

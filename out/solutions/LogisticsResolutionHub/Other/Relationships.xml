@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_log_dispute" />
+  <EntityRelationship Name="lk_log_dispute_createdby" />
+  <EntityRelationship Name="lk_log_dispute_modifiedby" />
+  <EntityRelationship Name="owner_log_dispute" />
+  <EntityRelationship Name="team_log_dispute" />
+  <EntityRelationship Name="TransactionCurrency_log_Dispute" />
+  <EntityRelationship Name="user_log_dispute" />
+</EntityRelationships>
