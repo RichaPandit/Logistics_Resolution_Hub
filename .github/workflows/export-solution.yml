@@ -54,3 +54,16 @@ jobs:
         with:
           name: LogisticsResolutionHub-source
           path: out/solutions/LogisticsResolutionHub
+          
+      - name: Commit solution source to GitHub
+        shell: pwsh
+        run: |
+          git config user.name "Richa Pandit"
+          git config user.email "rasagjnya@gmail.com"
+          git add out/solutions/LogisticsResolutionHub
+          if (-not (git diff --cached --quiet)) {
+            git commit -m "Export Dataverse solution source"
+            git push
+          } else {
+            Write-Host "No solution source changes to commit."
+          }
